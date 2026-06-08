@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información del Perro</title>
+    <style>
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            color: black;
+        }
+
+        .contenedor {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        strong {
+            display: inline-block;
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Información del Perro</h1>
+
+        <p><strong>Nombre del perro:</strong> Enrique</p>
+        <p><strong>Dueño:</strong> José Rodríguez</p>
+        <p><strong>Casa:</strong> Calle 50 por 30 y 80, Mérida</p>
+    </div>
+</body>
+</html>
